@@ -174,8 +174,6 @@ html.gallery-open { overflow: hidden; }
 .gallery-trigger { position: relative; display: block; width: 100%; padding: 0; border: 0; background: var(--deep); cursor: zoom-in; }
 .gallery-trigger > img { width: 100%; }
 .gallery-trigger:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
-.gallery-hint { position: absolute; right: .75rem; bottom: .75rem; padding: .375rem .625rem; border: 1px solid var(--control-border); border-radius: .375rem; background: var(--deep); color: var(--on-dark); font-size: .6875rem; }
-.gallery-trigger:hover .gallery-hint, .gallery-trigger:focus-visible .gallery-hint { color: var(--accent); }
 .stats-panel > .gallery-trigger { border-radius: .75rem; overflow: hidden; }
 .image-gallery { width: min(1440px, calc(100% - 32px)); max-width: none; max-height: calc(100dvh - 32px); padding: 0; border: 1px solid var(--frame-border); border-radius: var(--radius); background: var(--deep); color: var(--on-dark); }
 .image-gallery::backdrop { background: #000c; }

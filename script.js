@@ -139,11 +139,6 @@ if (screenshots.length) {
     trigger.setAttribute("aria-label", `Open image gallery: ${screenshot.alt}`);
     screenshot.before(trigger);
     trigger.append(screenshot);
-    const hint = document.createElement("span");
-    hint.className = "gallery-hint";
-    hint.setAttribute("aria-hidden", "true");
-    hint.textContent = "View gallery";
-    trigger.append(hint);
     trigger.addEventListener("click", () => {
       opener = trigger;
       gallery.showModal();
