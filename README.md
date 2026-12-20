@@ -1,0 +1,51 @@
+# Scout Trainer website
+
+A standalone, responsive HTML/CSS/JavaScript website. No build step, packages, analytics or external font requests are required.
+
+## Visual direction (trial)
+
+The current trial combines a light ivory background (`#FAF9F4`), white cards, charcoal text (`#222220`) and warm yellow accents (`#F2D15B`). Dark screenshot frames and soft shadows give the software previews contrast against the light page, including in the statistics section. The final waitlist band remains near-black. Both pages share the palette; layout and content are unchanged.
+
+## Preview
+
+Open `index.html` in a browser, or serve this folder locally:
+
+```powershell
+Set-Location "D:\Personal Projects\ScoutTrainerWebsite"
+python -m http.server 8080 --bind 127.0.0.1
+```
+
+Then visit `http://127.0.0.1:8080`.
+
+## Deploy
+
+Upload the **contents of this folder**, including `assets`, to any static web host. Use this folder as the publish directory. No build command is needed.
+
+The site works at either a domain root or a subdirectory: stylesheet, script and image paths are relative.
+
+## Content
+
+- Every early-access button links to https://forms.gle/aJxzYcZmN7GvhZP9A.
+- Prices are intentionally unannounced. Standard, Plus and Premium describe planned annual offerings; cloud and AI functionality are clearly marked as unreleased.
+- No download, purchase or fabricated customer/performance claims are included.
+- The statistics preview supports mouse and keyboard selection (Left/Right, Home/End). With JavaScript disabled, the initial statistics screenshot, navigation, FAQ and waitlist links still work.
+- The site does not collect form responses itself. The external waitlist opens in Google Forms.
+- LiveScout includes live action coding, playback, slow motion and live-stream recording, alongside scores, lineups and statistics.
+- `contact.html` displays a clickable email address and is linked from desktop/mobile navigation and the footer. There is no contact form, SMTP setup or backend; the email link opens the visitor's email app.
+
+## Screenshot assets
+
+Optimised WebP assets are derived from the supplied repository screenshots:
+
+| Asset | Source |
+| --- | --- |
+| `workspace-*` | `../ScoutTrainer/screenshots/3.png` |
+| `review-*` | `../ScoutTrainer/screenshots/16.png` |
+| `highlights-*` | `../ScoutTrainer/screenshots/19.png` |
+| `players-*` | `../ScoutTrainer/screenshots/7.png` |
+| `distribution-*` | `../ScoutTrainer/screenshots/11.png` |
+| `momentum-*` | `../ScoutTrainer/screenshots/12.png` |
+| `trajectories-*` | `../ScoutTrainer/screenshots/13.png` |
+| `focus-*` | `../ScoutTrainer/screenshots/14.png` |
+
+Each has 480, 960 and 1600-pixel versions. Original screenshots are unchanged. The court-shaped brand mark is a separate vector asset and does not reproduce the ball manufacturer's logo.
