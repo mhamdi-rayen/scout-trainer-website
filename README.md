@@ -25,6 +25,7 @@ The site works at either a domain root or a subdirectory: stylesheet, script and
 
 ## Content
 
+- The main hero headline and introduction prominently identify volleyball; the page title and social-sharing title describe professional volleyball scouting.
 - Every early-access button links to https://forms.gle/aJxzYcZmN7GvhZP9A.
 - Prices are intentionally unannounced. Standard, Plus and Premium describe planned annual offerings; cloud and AI functionality are clearly marked as unreleased.
 - No download, purchase or fabricated customer/performance claims are included.
