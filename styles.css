@@ -54,8 +54,6 @@ h3 { font-weight: 600; }
 .site-header { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--line); background: var(--header); backdrop-filter: blur(12px); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 80px; }
 .brand { display: inline-flex; align-items: center; gap: .625rem; font-size: 1.125rem; font-weight: 750; letter-spacing: -.04em; white-space: nowrap; }
-.brand-light { font-weight: 400; }
-.brand-period { color: var(--accent); }
 .desktop-nav, .header-cta { display: none; }
 .desktop-nav { gap: 2rem; font-size: .8125rem; font-weight: 500; }
 .desktop-nav a { padding-block: .75rem; }
@@ -80,6 +78,9 @@ h3 { font-weight: 600; }
 .frame-note { color: var(--dark-muted); text-align: right; }
 .product-frame > img { width: 100%; }
 .hero-frame { border-radius: 1rem; box-shadow: 0 32px 60px var(--shadow); }
+.hero-frame .frame-label { flex-wrap: wrap; }
+.hero-wordmark { width: clamp(200px, 26vw, 320px); max-width: 100%; height: auto; }
+.hero-brand { width: clamp(280px, 44vw, 520px); margin-bottom: 1rem; }
 .hero-frame figcaption { padding: .9rem 1rem; color: var(--dark-muted); font-size: .6875rem; text-align: center; }
 .hero-footnote { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 2rem; margin-top: 1.5rem; color: var(--muted); font-size: .6875rem; }
 .section { padding-block: var(--space); }

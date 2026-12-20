@@ -6,6 +6,12 @@ A standalone, responsive HTML/CSS/JavaScript website. No build step, packages, a
 
 The current trial combines a light ivory background (`#FAF9F4`), white cards, charcoal text (`#222220`) and warm yellow accents (`#F2D15B`). Dark screenshot frames and soft shadows give the software previews contrast against the light page, including in the statistics section. The final waitlist band remains near-black. Both pages share the palette; layout and content are unchanged.
 
+## Branding
+
+[Brand assets](assets/branding/) contain the shared white, black and yellow volleyball/focus-frame icon, light/dark SVG wordmarks, PNG exports and approved concept. Both pages use `assets/mark.svg` in their headers, footers and favicons, paired with readable live-text wordmarks. Keep this mark identical to `assets/branding/mark.svg` and the desktop/client copies.
+
+The hero displays the horizontal light-surface wordmark directly above the main headline, scaling up to 520px wide while fitting smaller screens. The first product screenshot also has the horizontal white/yellow wordmark above it in its dark header strip. Neither logo is part of the image gallery. Horizontal wordmarks have transparent backgrounds and should be displayed on their matching light or dark surface.
+
 ## Preview
 
 Open `index.html` in a browser, or serve this folder locally:
@@ -51,4 +57,4 @@ Optimised WebP assets are derived from the supplied repository screenshots:
 | `trajectories-*` | `../ScoutTrainer/screenshots/13.png` |
 | `focus-*` | `../ScoutTrainer/screenshots/14.png` |
 
-Each has 480, 960 and 1600-pixel versions. Original screenshots are unchanged. The court-shaped brand mark is a separate vector asset and does not reproduce the ball manufacturer's logo.
+Each has 480, 960 and 1600-pixel versions. Original screenshots are unchanged and may show earlier application branding. The current volleyball/focus-frame brand mark is separate original vector artwork.
